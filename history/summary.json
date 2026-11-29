@@ -60,21 +60,22 @@
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "up",
-    "uptime": "98.72%",
-    "uptimeDay": "100.00%",
+    "status": "degraded",
+    "uptime": "98.73%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.66%",
-    "uptimeYear": "98.72%",
-    "time": 1764,
-    "timeDay": 1384,
-    "timeWeek": 1462,
-    "timeMonth": 1768,
-    "timeYear": 1764,
+    "uptimeYear": "98.73%",
+    "time": 1774,
+    "timeDay": 1687,
+    "timeWeek": 1511,
+    "timeMonth": 1778,
+    "timeYear": 1774,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
-      "2026-11-18": 5
+      "2026-11-18": 5,
+      "2026-11-29": 0
     }
   }
 ]
