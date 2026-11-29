@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 858,
-    "timeDay": 748,
-    "timeWeek": 769,
+    "timeDay": 746,
+    "timeWeek": 768,
     "timeMonth": 859,
     "timeYear": 858,
     "dailyMinutesDown": {}
@@ -31,7 +31,7 @@
     "time": 976,
     "timeDay": 604,
     "timeWeek": 731,
-    "timeMonth": 979,
+    "timeMonth": 978,
     "timeYear": 976,
     "dailyMinutesDown": {
       "2026-11-05": 5
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1559,
-    "timeDay": 1175,
-    "timeWeek": 1310,
-    "timeMonth": 1562,
-    "timeYear": 1559,
+    "time": 1558,
+    "timeDay": 1174,
+    "timeWeek": 1307,
+    "timeMonth": 1561,
+    "timeYear": 1558,
     "dailyMinutesDown": {}
   },
   {
@@ -61,21 +61,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
     "status": "up",
-    "uptime": "98.72%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "98.65%",
-    "uptimeYear": "98.72%",
-    "time": 1773,
+    "uptime": "98.73%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "98.66%",
+    "uptimeYear": "98.73%",
+    "time": 1771,
     "timeDay": 1658,
-    "timeWeek": 1507,
-    "timeMonth": 1777,
-    "timeYear": 1773,
+    "timeWeek": 1502,
+    "timeMonth": 1776,
+    "timeYear": 1771,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
-      "2026-11-18": 5,
-      "2026-11-29": 4
+      "2026-11-18": 5
     }
   }
 ]
