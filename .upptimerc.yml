@@ -1,3 +1,4 @@
+# CONFIRMAR: cuenta u organizacion de GitHub duena del repositorio (el usuario la elige al crearlo)
 owner: rproboste
 repo: inveo-status
 user-agent: inveo-status
@@ -24,6 +25,11 @@ sites:
     url: https://api.inveo.cl/ip/v1/
     headers: ["User-Agent: InveoStatus/1.0 (+https://status.inveo.cl)"]
     maxResponseTime: 3000
+  - name: Tareas programadas
+    url: https://api.inveo.cl/estado/v1/
+    headers: ["User-Agent: InveoStatus/1.0 (+https://status.inveo.cl)"]
+    maxResponseTime: 3000
+    __dangerous__body_down_if_text_missing: '"planificador":"ok"'
 
 status-website:
   cname: status.inveo.cl
@@ -33,9 +39,11 @@ status-website:
   introTitle: Estado público de Inveo
   introMessage: >-
     Comprobamos desde fuera, desde la nube de GitHub, la disponibilidad de solo
-    cuatro servicios de [Inveo](https://inveo.cl) cada 5 minutos: Portal,
-    Inicio de sesión, Radar de licitaciones y API. No hay datos anteriores a
-    la puesta en marcha. «Degradado» significa una respuesta de más de 3 segundos.
+    cinco servicios de [Inveo](https://inveo.cl) cada 5 minutos: Portal,
+    Inicio de sesión, Radar de licitaciones, API y Tareas programadas. No hay datos anteriores a
+    la puesta en marcha. Esta página solo cambia cuando un servicio cambia de estado.
+    Los tiempos de respuesta se actualizan aproximadamente cada hora y los gráficos
+    de detalle una vez al día. «Degradado» significa una respuesta de más de 3 segundos.
     Las mantenciones anunciadas se excluyen según su programación en Upptime.
     [Contacto y soporte](mailto:contacto@inveo.cl).
   navbar:
