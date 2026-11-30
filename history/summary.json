@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 857,
-    "timeDay": 769,
+    "time": 856,
+    "timeDay": 770,
     "timeWeek": 771,
     "timeMonth": 857,
-    "timeYear": 857,
+    "timeYear": 856,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
-    "time": 974,
-    "timeDay": 811,
-    "timeWeek": 749,
+    "time": 973,
+    "timeDay": 812,
+    "timeWeek": 750,
     "timeMonth": 976,
-    "timeYear": 974,
+    "timeYear": 973,
     "dailyMinutesDown": {
       "2026-11-05": 5
     }
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1547,
-    "timeDay": 1100,
-    "timeWeek": 1283,
-    "timeMonth": 1551,
-    "timeYear": 1547,
+    "time": 1546,
+    "timeDay": 1096,
+    "timeWeek": 1281,
+    "timeMonth": 1550,
+    "timeYear": 1546,
     "dailyMinutesDown": {}
   },
   {
@@ -60,22 +60,40 @@
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.75%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.11%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.10%",
     "uptimeYear": "98.75%",
-    "time": 1765,
-    "timeDay": 1711,
-    "timeWeek": 1502,
-    "timeMonth": 1761,
-    "timeYear": 1765,
+    "time": 1764,
+    "timeDay": 1682,
+    "timeWeek": 1498,
+    "timeMonth": 1760,
+    "timeYear": 1764,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-11-30": 0
+      "2026-11-30": 2
     }
+  },
+  {
+    "name": "Tareas programadas",
+    "url": "https://api.inveo.cl/estado/v1/",
+    "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
+    "slug": "tareas-programadas",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 682,
+    "timeDay": 682,
+    "timeWeek": 682,
+    "timeMonth": 682,
+    "timeYear": 682,
+    "dailyMinutesDown": {}
   }
 ]
