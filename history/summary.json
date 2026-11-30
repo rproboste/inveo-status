@@ -62,9 +62,9 @@
     "slug": "api",
     "status": "up",
     "uptime": "98.74%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.95%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "98.96%",
     "uptimeYear": "98.74%",
     "time": 1770,
     "timeDay": 1698,
@@ -74,8 +74,7 @@
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
-      "2026-11-18": 5,
-      "2026-11-30": 1
+      "2026-11-18": 5
     }
   }
 ]
