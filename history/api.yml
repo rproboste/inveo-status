@@ -1,7 +1,7 @@
 url: https://api.inveo.cl/ip/v1/
-status: degraded
+status: up
 code: 200
-responseTime: 4516
-lastUpdated: 2026-12-01T12:03:23.523Z
+responseTime: 641
+lastUpdated: 2026-12-01T12:07:42.900Z
 startTime: 2026-10-28T20:13:51.563Z
 generator: Upptime <https://github.com/upptime/upptime>
