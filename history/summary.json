@@ -23,11 +23,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.inveo.cl.ico",
     "slug": "inicio-de-sesion",
     "status": "up",
-    "uptime": "99.92%",
-    "uptimeDay": "97.46%",
-    "uptimeWeek": "99.64%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.92%",
+    "uptime": "99.91%",
+    "uptimeDay": "97.26%",
+    "uptimeWeek": "99.61%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.91%",
     "time": 984,
     "timeDay": 1201,
     "timeWeek": 865,
@@ -35,7 +35,7 @@
     "timeYear": 984,
     "dailyMinutesDown": {
       "2026-11-05": 5,
-      "2026-12-02": 37
+      "2026-12-02": 39
     }
   },
   {
@@ -45,8 +45,8 @@
     "slug": "radar-de-licitaciones",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1528,
@@ -54,9 +54,7 @@
     "timeWeek": 1227,
     "timeMonth": 1482,
     "timeYear": 1528,
-    "dailyMinutesDown": {
-      "2026-12-02": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
@@ -86,18 +84,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
     "status": "up",
-    "uptime": "96.70%",
-    "uptimeDay": "92.59%",
-    "uptimeWeek": "96.70%",
-    "uptimeMonth": "96.70%",
-    "uptimeYear": "96.70%",
+    "uptime": "96.61%",
+    "uptimeDay": "92.40%",
+    "uptimeWeek": "96.61%",
+    "uptimeMonth": "96.61%",
+    "uptimeYear": "96.61%",
     "time": 1110,
     "timeDay": 1080,
     "timeWeek": 1110,
     "timeMonth": 1110,
     "timeYear": 1110,
     "dailyMinutesDown": {
-      "2026-12-02": 107
+      "2026-12-02": 109
     }
   }
 ]
