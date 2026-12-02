@@ -22,20 +22,20 @@
     "url": "https://auth.inveo.cl/.well-known/openid-configuration",
     "icon": "https://icons.duckduckgo.com/ip3/auth.inveo.cl.ico",
     "slug": "inicio-de-sesion",
-    "status": "up",
-    "uptime": "99.98%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
-    "time": 983,
-    "timeDay": 1276,
-    "timeWeek": 823,
-    "timeMonth": 969,
-    "timeYear": 983,
+    "status": "degraded",
+    "uptime": "99.99%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 988,
+    "timeDay": 1400,
+    "timeWeek": 847,
+    "timeMonth": 975,
+    "timeYear": 988,
     "dailyMinutesDown": {
       "2026-11-05": 5,
-      "2026-12-02": 5
+      "2026-12-02": 0
     }
   },
   {
@@ -51,8 +51,8 @@
     "uptimeYear": "100.00%",
     "time": 1530,
     "timeDay": 785,
-    "timeWeek": 1219,
-    "timeMonth": 1506,
+    "timeWeek": 1207,
+    "timeMonth": 1507,
     "timeYear": 1530,
     "dailyMinutesDown": {}
   },
@@ -70,7 +70,7 @@
     "time": 1762,
     "timeDay": 1811,
     "timeWeek": 1439,
-    "timeMonth": 1725,
+    "timeMonth": 1726,
     "timeYear": 1762,
     "dailyMinutesDown": {
       "2026-10-30": 196,
