@@ -13,7 +13,7 @@
     "time": 856,
     "timeDay": 837,
     "timeWeek": 786,
-    "timeMonth": 807,
+    "timeMonth": 804,
     "timeYear": 856,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 985,
     "timeDay": 1333,
     "timeWeek": 851,
-    "timeMonth": 967,
+    "timeMonth": 966,
     "timeYear": 985,
     "dailyMinutesDown": {
       "2026-11-05": 5
@@ -51,7 +51,7 @@
     "time": 1529,
     "timeDay": 1102,
     "timeWeek": 1212,
-    "timeMonth": 1491,
+    "timeMonth": 1487,
     "timeYear": 1529,
     "dailyMinutesDown": {}
   },
@@ -60,21 +60,22 @@
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.82%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "98.82%",
-    "time": 1760,
-    "timeDay": 1548,
-    "timeWeek": 1436,
-    "timeMonth": 1719,
-    "timeYear": 1760,
+    "time": 1762,
+    "timeDay": 1643,
+    "timeWeek": 1440,
+    "timeMonth": 1723,
+    "timeYear": 1762,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
-      "2026-11-18": 5
+      "2026-11-18": 5,
+      "2026-12-02": 0
     }
   },
   {
