@@ -24,7 +24,7 @@
     "slug": "inicio-de-sesion",
     "status": "up",
     "uptime": "97.70%",
-    "uptimeDay": "17.98%",
+    "uptimeDay": "17.94%",
     "uptimeWeek": "88.28%",
     "uptimeMonth": "97.29%",
     "uptimeYear": "97.70%",
@@ -35,7 +35,7 @@
     "timeYear": 977,
     "dailyMinutesDown": {
       "2026-11-05": 5,
-      "2026-12-03": 874,
+      "2026-12-03": 875,
       "2026-12-02": 307
     }
   },
@@ -46,8 +46,8 @@
     "slug": "radar-de-licitaciones",
     "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1524,
@@ -56,7 +56,7 @@
     "timeMonth": 1468,
     "timeYear": 1524,
     "dailyMinutesDown": {
-      "2026-12-03": 1
+      "2026-12-03": 2
     }
   },
   {
@@ -66,8 +66,8 @@
     "slug": "api",
     "status": "degraded",
     "uptime": "98.86%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "98.86%",
     "time": 1747,
@@ -79,7 +79,7 @@
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-03": 0
+      "2026-12-03": 1
     }
   },
   {
