@@ -25,8 +25,8 @@
     "status": "up",
     "uptime": "96.57%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "82.34%",
-    "uptimeMonth": "95.93%",
+    "uptimeWeek": "82.33%",
+    "uptimeMonth": "95.92%",
     "uptimeYear": "96.57%",
     "time": 973,
     "timeDay": 664,
@@ -35,7 +35,7 @@
     "timeYear": 973,
     "dailyMinutesDown": {
       "2026-11-05": 5,
-      "2026-12-04": 33,
+      "2026-12-04": 34,
       "2026-12-03": 1440,
       "2026-12-02": 307
     }
@@ -87,7 +87,7 @@
     "slug": "tareas-programadas",
     "status": "up",
     "uptime": "88.34%",
-    "uptimeDay": "88.21%",
+    "uptimeDay": "88.28%",
     "uptimeWeek": "88.34%",
     "uptimeMonth": "88.34%",
     "uptimeYear": "88.34%",
