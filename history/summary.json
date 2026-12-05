@@ -25,7 +25,7 @@
     "status": "up",
     "uptime": "93.98%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "68.06%",
+    "uptimeWeek": "68.05%",
     "uptimeMonth": "92.64%",
     "uptimeYear": "93.98%",
     "time": 965,
@@ -47,19 +47,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 1517,
     "timeDay": 1533,
     "timeWeek": 1263,
     "timeMonth": 1454,
     "timeYear": 1517,
-    "dailyMinutesDown": {
-      "2026-12-05": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
