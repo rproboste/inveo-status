@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 845,
-    "timeDay": 821,
+    "timeDay": 822,
     "timeWeek": 794,
     "timeMonth": 805,
     "timeYear": 845,
@@ -29,7 +29,7 @@
     "uptimeMonth": "91.67%",
     "uptimeYear": "93.71%",
     "time": 955,
-    "timeDay": 616,
+    "timeDay": 615,
     "timeWeek": 871,
     "timeMonth": 909,
     "timeYear": 955,
@@ -53,7 +53,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1483,
-    "timeDay": 1286,
+    "timeDay": 1305,
     "timeWeek": 1172,
     "timeMonth": 1392,
     "timeYear": 1483,
@@ -64,21 +64,22 @@
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.99%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "98.99%",
-    "time": 1709,
-    "timeDay": 1559,
-    "timeWeek": 1451,
-    "timeMonth": 1632,
-    "timeYear": 1709,
+    "time": 1717,
+    "timeDay": 1908,
+    "timeWeek": 1500,
+    "timeMonth": 1643,
+    "timeYear": 1717,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
-      "2026-11-18": 5
+      "2026-11-18": 5,
+      "2026-12-08": 0
     }
   },
   {
@@ -87,11 +88,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
     "status": "up",
-    "uptime": "94.43%",
-    "uptimeDay": "99.33%",
-    "uptimeWeek": "93.97%",
-    "uptimeMonth": "94.43%",
-    "uptimeYear": "94.43%",
+    "uptime": "94.53%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "94.07%",
+    "uptimeMonth": "94.53%",
+    "uptimeYear": "94.53%",
     "time": 1329,
     "timeDay": 1247,
     "timeWeek": 1367,
@@ -100,8 +101,7 @@
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
-      "2026-12-04": 19,
-      "2026-12-08": 10
+      "2026-12-04": 19
     }
   }
 ]
