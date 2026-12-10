@@ -22,15 +22,15 @@
     "url": "https://auth.inveo.cl/.well-known/openid-configuration",
     "icon": "https://icons.duckduckgo.com/ip3/auth.inveo.cl.ico",
     "slug": "inicio-de-sesion",
-    "status": "degraded",
+    "status": "up",
     "uptime": "94.02%",
-    "uptimeDay": "99.97%",
+    "uptimeDay": "99.68%",
     "uptimeWeek": "71.04%",
-    "uptimeMonth": "91.67%",
+    "uptimeMonth": "91.66%",
     "uptimeYear": "94.02%",
     "time": 946,
-    "timeDay": 808,
-    "timeWeek": 778,
+    "timeDay": 800,
+    "timeWeek": 777,
     "timeMonth": 884,
     "timeYear": 946,
     "dailyMinutesDown": {
@@ -39,7 +39,7 @@
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 307,
-      "2026-12-10": 0
+      "2026-12-10": 5
     }
   },
   {
