@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 852,
-    "timeDay": 788,
-    "timeWeek": 873,
+    "timeDay": 785,
+    "timeWeek": 872,
     "timeMonth": 815,
     "timeYear": 852,
     "dailyMinutesDown": {}
@@ -29,9 +29,9 @@
     "uptimeMonth": "91.67%",
     "uptimeYear": "94.39%",
     "time": 935,
-    "timeDay": 1035,
-    "timeWeek": 762,
-    "timeMonth": 875,
+    "timeDay": 1020,
+    "timeWeek": 761,
+    "timeMonth": 874,
     "timeYear": 935,
     "dailyMinutesDown": {
       "2026-11-05": 5,
@@ -47,19 +47,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
-    "time": 1475,
-    "timeDay": 1245,
-    "timeWeek": 1335,
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 1474,
+    "timeDay": 1225,
+    "timeWeek": 1332,
     "timeMonth": 1368,
-    "timeYear": 1475,
-    "dailyMinutesDown": {
-      "2026-12-13": 4
-    }
+    "timeYear": 1474,
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
@@ -68,21 +66,20 @@
     "slug": "api",
     "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.09%",
-    "time": 1709,
-    "timeDay": 1273,
-    "timeWeek": 1666,
+    "time": 1708,
+    "timeDay": 1251,
+    "timeWeek": 1662,
     "timeMonth": 1570,
-    "timeYear": 1709,
+    "timeYear": 1708,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5,
-      "2026-12-13": 4
+      "2026-12-08": 5
     }
   },
   {
@@ -91,21 +88,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
     "status": "up",
-    "uptime": "96.67%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "96.67%",
-    "uptimeYear": "96.67%",
-    "time": 1258,
-    "timeDay": 1077,
-    "timeWeek": 1288,
-    "timeMonth": 1258,
-    "timeYear": 1258,
+    "uptime": "96.69%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "96.69%",
+    "uptimeYear": "96.69%",
+    "time": 1257,
+    "timeDay": 1065,
+    "timeWeek": 1286,
+    "timeMonth": 1257,
+    "timeYear": 1257,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
-      "2026-12-04": 19,
-      "2026-12-13": 3
+      "2026-12-04": 19
     }
   }
 ]
