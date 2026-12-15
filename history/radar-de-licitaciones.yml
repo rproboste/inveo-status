@@ -1,7 +1,7 @@
 url: https://radar.inveo.cl/
-status: up
+status: degraded
 code: 200
-responseTime: 821
-lastUpdated: 2026-12-15T06:28:09.240Z
+responseTime: 5504
+lastUpdated: 2026-12-15T07:18:22.396Z
 startTime: 2026-10-28T20:13:45.582Z
 generator: Upptime <https://github.com/upptime/upptime>
