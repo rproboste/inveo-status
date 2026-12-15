@@ -89,8 +89,8 @@
     "slug": "tareas-programadas",
     "status": "down",
     "uptime": "97.15%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "97.15%",
     "uptimeYear": "97.15%",
     "time": 1286,
@@ -102,7 +102,7 @@
       "2026-12-03": 203,
       "2026-12-02": 377,
       "2026-12-04": 19,
-      "2026-12-15": 0
+      "2026-12-15": 1
     }
   }
 ]
