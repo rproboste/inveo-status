@@ -30,7 +30,7 @@
     "uptimeYear": "95.29%",
     "time": 931,
     "timeDay": 799,
-    "timeWeek": 847,
+    "timeWeek": 823,
     "timeMonth": 840,
     "timeYear": 931,
     "dailyMinutesDown": {
@@ -66,8 +66,8 @@
     "slug": "api",
     "status": "up",
     "uptime": "99.24%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.24%",
     "time": 1697,
@@ -79,8 +79,7 @@
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5,
-      "2026-12-21": 1
+      "2026-12-08": 5
     }
   },
   {
