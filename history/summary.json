@@ -46,19 +46,19 @@
     "url": "https://radar.inveo.cl/",
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
-    "status": "degraded",
-    "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
     "time": 1424,
-    "timeDay": 1491,
-    "timeWeek": 1127,
+    "timeDay": 1474,
+    "timeWeek": 1125,
     "timeMonth": 1247,
     "timeYear": 1424,
     "dailyMinutesDown": {
-      "2026-12-21": 1
+      "2026-12-21": 4
     }
   },
   {
