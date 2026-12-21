@@ -46,19 +46,19 @@
     "url": "https://radar.inveo.cl/",
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
-    "status": "degraded",
-    "uptime": "100.00%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
     "time": 1425,
-    "timeDay": 1257,
-    "timeWeek": 1169,
+    "timeDay": 1246,
+    "timeWeek": 1168,
     "timeMonth": 1245,
     "timeYear": 1425,
     "dailyMinutesDown": {
-      "2026-12-21": 2
+      "2026-12-21": 5
     }
   },
   {
@@ -66,23 +66,23 @@
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.23%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.74%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.23%",
     "time": 1695,
-    "timeDay": 1404,
-    "timeWeek": 1447,
-    "timeMonth": 1583,
+    "timeDay": 1387,
+    "timeWeek": 1429,
+    "timeMonth": 1582,
     "timeYear": 1695,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
       "2026-12-08": 5,
-      "2026-12-21": 1
+      "2026-12-21": 4
     }
   },
   {
@@ -90,22 +90,22 @@
     "url": "https://api.inveo.cl/estado/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
-    "status": "degraded",
-    "uptime": "98.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.00%",
-    "uptimeYear": "98.00%",
-    "time": 1317,
-    "timeDay": 1383,
-    "timeWeek": 1395,
-    "timeMonth": 1317,
-    "timeYear": 1317,
+    "status": "up",
+    "uptime": "97.99%",
+    "uptimeDay": "99.77%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "97.99%",
+    "uptimeYear": "97.99%",
+    "time": 1316,
+    "timeDay": 1361,
+    "timeWeek": 1392,
+    "timeMonth": 1316,
+    "timeYear": 1316,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
       "2026-12-04": 19,
-      "2026-12-21": 0
+      "2026-12-21": 3
     }
   }
 ]
