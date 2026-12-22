@@ -87,22 +87,22 @@
     "url": "https://api.inveo.cl/estado/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
-    "status": "degraded",
-    "uptime": "98.06%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.06%",
-    "uptimeYear": "98.06%",
-    "time": 1301,
-    "timeDay": 1149,
-    "timeWeek": 1364,
-    "timeMonth": 1301,
-    "timeYear": 1301,
+    "status": "up",
+    "uptime": "98.05%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "98.05%",
+    "uptimeYear": "98.05%",
+    "time": 1300,
+    "timeDay": 1134,
+    "timeWeek": 1361,
+    "timeMonth": 1300,
+    "timeYear": 1300,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
       "2026-12-04": 19,
-      "2026-12-22": 1
+      "2026-12-22": 4
     }
   }
 ]
