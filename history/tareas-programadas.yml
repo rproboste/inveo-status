@@ -1,7 +1,7 @@
 url: https://api.inveo.cl/estado/v1/
-status: down
-code: 503
-responseTime: 587
-lastUpdated: 2026-12-22T15:13:04.471Z
+status: up
+code: 200
+responseTime: 533
+lastUpdated: 2026-12-22T15:27:17.658Z
 startTime: 2026-11-30T13:40:19.733Z
 generator: Upptime <https://github.com/upptime/upptime>
