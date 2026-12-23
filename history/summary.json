@@ -46,40 +46,43 @@
     "url": "https://radar.inveo.cl/",
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
-    "status": "up",
+    "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1414,
-    "timeDay": 895,
-    "timeWeek": 1119,
-    "timeMonth": 1240,
-    "timeYear": 1414,
-    "dailyMinutesDown": {}
+    "time": 1416,
+    "timeDay": 1015,
+    "timeWeek": 1134,
+    "timeMonth": 1243,
+    "timeYear": 1416,
+    "dailyMinutesDown": {
+      "2026-12-23": 1
+    }
   },
   {
     "name": "API",
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.26%",
-    "time": 1675,
-    "timeDay": 971,
-    "timeWeek": 1299,
-    "timeMonth": 1539,
-    "timeYear": 1675,
+    "time": 1676,
+    "timeDay": 1076,
+    "timeWeek": 1312,
+    "timeMonth": 1541,
+    "timeYear": 1676,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5
+      "2026-12-08": 5,
+      "2026-12-23": 1
     }
   },
   {
@@ -87,21 +90,22 @@
     "url": "https://api.inveo.cl/estado/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.19%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.19%",
     "uptimeYear": "98.19%",
-    "time": 1272,
-    "timeDay": 937,
-    "timeWeek": 1124,
-    "timeMonth": 1272,
-    "timeYear": 1272,
+    "time": 1276,
+    "timeDay": 1012,
+    "timeWeek": 1137,
+    "timeMonth": 1276,
+    "timeYear": 1276,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
-      "2026-12-04": 19
+      "2026-12-04": 19,
+      "2026-12-23": 0
     }
   }
 ]
