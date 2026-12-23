@@ -22,15 +22,15 @@
     "url": "https://auth.inveo.cl/.well-known/openid-configuration",
     "icon": "https://icons.duckduckgo.com/ip3/auth.inveo.cl.ico",
     "slug": "inicio-de-sesion",
-    "status": "degraded",
+    "status": "up",
     "uptime": "95.48%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "91.66%",
     "uptimeYear": "95.48%",
     "time": 934,
     "timeDay": 717,
-    "timeWeek": 917,
+    "timeWeek": 916,
     "timeMonth": 853,
     "timeYear": 934,
     "dailyMinutesDown": {
@@ -39,7 +39,7 @@
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 307,
-      "2026-12-23": 2
+      "2026-12-23": 4
     }
   },
   {
@@ -47,19 +47,19 @@
     "url": "https://radar.inveo.cl/",
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 1417,
-    "timeDay": 1257,
-    "timeWeek": 1189,
-    "timeMonth": 1250,
+    "timeDay": 1235,
+    "timeWeek": 1186,
+    "timeMonth": 1249,
     "timeYear": 1417,
     "dailyMinutesDown": {
-      "2026-12-23": 1
+      "2026-12-23": 3
     }
   },
   {
@@ -97,7 +97,7 @@
     "uptimeMonth": "98.23%",
     "uptimeYear": "98.23%",
     "time": 1278,
-    "timeDay": 1215,
+    "timeDay": 1229,
     "timeWeek": 1133,
     "timeMonth": 1278,
     "timeYear": 1278,
