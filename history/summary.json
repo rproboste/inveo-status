@@ -29,7 +29,7 @@
     "uptimeMonth": "91.67%",
     "uptimeYear": "95.56%",
     "time": 931,
-    "timeDay": 777,
+    "timeDay": 634,
     "timeWeek": 865,
     "timeMonth": 849,
     "timeYear": 931,
@@ -66,8 +66,8 @@
     "slug": "api",
     "status": "up",
     "uptime": "99.28%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.28%",
     "time": 1669,
@@ -79,8 +79,7 @@
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5,
-      "2026-12-25": 2
+      "2026-12-08": 5
     }
   },
   {
@@ -90,8 +89,8 @@
     "slug": "tareas-programadas",
     "status": "up",
     "uptime": "98.30%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "98.30%",
     "uptimeYear": "98.30%",
     "time": 1265,
@@ -102,8 +101,7 @@
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
-      "2026-12-04": 19,
-      "2026-12-25": 1
+      "2026-12-04": 19
     }
   }
 ]
