@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 844,
-    "timeDay": 786,
-    "timeWeek": 782,
+    "timeDay": 790,
+    "timeWeek": 783,
     "timeMonth": 831,
     "timeYear": 844,
     "dailyMinutesDown": {}
@@ -29,8 +29,8 @@
     "uptimeMonth": "91.67%",
     "uptimeYear": "95.92%",
     "time": 915,
-    "timeDay": 662,
-    "timeWeek": 734,
+    "timeDay": 661,
+    "timeWeek": 735,
     "timeMonth": 850,
     "timeYear": 915,
     "dailyMinutesDown": {
@@ -53,8 +53,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1389,
-    "timeDay": 776,
-    "timeWeek": 1127,
+    "timeDay": 787,
+    "timeWeek": 1128,
     "timeMonth": 1206,
     "timeYear": 1389,
     "dailyMinutesDown": {}
@@ -66,21 +66,20 @@
     "slug": "api",
     "status": "up",
     "uptime": "99.34%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.34%",
     "time": 1663,
-    "timeDay": 2024,
-    "timeWeek": 1524,
+    "timeDay": 2027,
+    "timeWeek": 1520,
     "timeMonth": 1553,
     "timeYear": 1663,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5,
-      "2026-12-29": 2
+      "2026-12-08": 5
     }
   },
   {
@@ -90,20 +89,19 @@
     "slug": "tareas-programadas",
     "status": "up",
     "uptime": "98.59%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "98.59%",
     "uptimeYear": "98.59%",
-    "time": 1247,
-    "timeDay": 1558,
-    "timeWeek": 1131,
-    "timeMonth": 1247,
-    "timeYear": 1247,
+    "time": 1246,
+    "timeDay": 1554,
+    "timeWeek": 1134,
+    "timeMonth": 1246,
+    "timeYear": 1246,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
-      "2026-12-04": 19,
-      "2026-12-29": 1
+      "2026-12-04": 19
     }
   }
 ]
