@@ -30,7 +30,7 @@
     "uptimeYear": "95.98%",
     "time": 912,
     "timeDay": 741,
-    "timeWeek": 737,
+    "timeWeek": 716,
     "timeMonth": 847,
     "timeYear": 912,
     "dailyMinutesDown": {
@@ -48,18 +48,16 @@
     "slug": "radar-de-licitaciones",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1389,
     "timeDay": 1380,
     "timeWeek": 1151,
     "timeMonth": 1212,
     "timeYear": 1389,
-    "dailyMinutesDown": {
-      "2026-12-31": 3
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
@@ -68,8 +66,8 @@
     "slug": "api",
     "status": "up",
     "uptime": "99.35%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.35%",
     "time": 1661,
@@ -81,8 +79,7 @@
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5,
-      "2026-12-31": 2
+      "2026-12-08": 5
     }
   },
   {
