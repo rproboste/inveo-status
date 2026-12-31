@@ -24,8 +24,8 @@
     "slug": "inicio-de-sesion",
     "status": "degraded",
     "uptime": "96.02%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "91.67%",
     "uptimeYear": "96.02%",
     "time": 912,
@@ -39,7 +39,7 @@
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 307,
-      "2026-12-31": 0
+      "2026-12-31": 1
     }
   },
   {
@@ -66,11 +66,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
     "status": "up",
-    "uptime": "99.35%",
+    "uptime": "99.36%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.99%",
-    "uptimeYear": "99.35%",
+    "uptimeYear": "99.36%",
     "time": 1656,
     "timeDay": 1080,
     "timeWeek": 1506,
