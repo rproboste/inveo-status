@@ -48,8 +48,8 @@
     "slug": "radar-de-licitaciones",
     "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1391,
@@ -58,7 +58,7 @@
     "timeMonth": 1217,
     "timeYear": 1391,
     "dailyMinutesDown": {
-      "2026-12-31": 1
+      "2026-12-31": 2
     }
   },
   {
