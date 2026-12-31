@@ -47,41 +47,40 @@
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 1394,
     "timeDay": 1550,
     "timeWeek": 1192,
     "timeMonth": 1228,
     "timeYear": 1394,
-    "dailyMinutesDown": {
-      "2026-12-31": 5
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.35%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.35%",
-    "time": 1657,
-    "timeDay": 1384,
-    "timeWeek": 1494,
-    "timeMonth": 1544,
-    "timeYear": 1657,
+    "time": 1659,
+    "timeDay": 1508,
+    "timeWeek": 1509,
+    "timeMonth": 1547,
+    "timeYear": 1659,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5
+      "2026-12-08": 5,
+      "2026-12-31": 1
     }
   },
   {
@@ -89,21 +88,22 @@
     "url": "https://api.inveo.cl/estado/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.65%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.63%",
     "uptimeYear": "98.65%",
-    "time": 1239,
-    "timeDay": 1119,
-    "timeWeek": 1102,
-    "timeMonth": 1239,
-    "timeYear": 1239,
+    "time": 1242,
+    "timeDay": 1221,
+    "timeWeek": 1116,
+    "timeMonth": 1242,
+    "timeYear": 1242,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
-      "2026-12-04": 19
+      "2026-12-04": 19,
+      "2026-12-31": 0
     }
   }
 ]
