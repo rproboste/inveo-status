@@ -73,7 +73,7 @@
     "time": 1659,
     "timeDay": 1400,
     "timeWeek": 1495,
-    "timeMonth": 1551,
+    "timeMonth": 1552,
     "timeYear": 1659,
     "dailyMinutesDown": {
       "2026-10-30": 196,
@@ -87,22 +87,22 @@
     "url": "https://api.inveo.cl/estado/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
-    "status": "degraded",
-    "uptime": "98.64%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.63%",
-    "uptimeYear": "98.64%",
-    "time": 1243,
-    "timeDay": 1163,
-    "timeWeek": 1113,
-    "timeMonth": 1243,
-    "timeYear": 1243,
+    "status": "up",
+    "uptime": "98.63%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "98.62%",
+    "uptimeYear": "98.63%",
+    "time": 1242,
+    "timeDay": 1141,
+    "timeWeek": 1110,
+    "timeMonth": 1242,
+    "timeYear": 1242,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
       "2026-12-04": 19,
-      "2026-12-31": 0
+      "2026-12-31": 4
     }
   }
 ]
