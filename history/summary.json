@@ -46,19 +46,19 @@
     "url": "https://radar.inveo.cl/",
     "icon": "https://icons.duckduckgo.com/ip3/radar.inveo.cl.ico",
     "slug": "radar-de-licitaciones",
-    "status": "degraded",
-    "uptime": "100.00%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
     "time": 1391,
-    "timeDay": 1617,
-    "timeWeek": 1207,
+    "timeDay": 1592,
+    "timeWeek": 1205,
     "timeMonth": 1220,
     "timeYear": 1391,
     "dailyMinutesDown": {
-      "2026-12-31": 1
+      "2026-12-31": 5
     }
   },
   {
@@ -66,23 +66,23 @@
     "url": "https://api.inveo.cl/ip/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "api",
-    "status": "degraded",
-    "uptime": "99.36%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.36%",
+    "status": "up",
+    "uptime": "99.35%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.35%",
     "time": 1657,
-    "timeDay": 1613,
-    "timeWeek": 1563,
-    "timeMonth": 1548,
+    "timeDay": 1591,
+    "timeWeek": 1560,
+    "timeMonth": 1547,
     "timeYear": 1657,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
       "2026-12-08": 5,
-      "2026-12-31": 1
+      "2026-12-31": 5
     }
   },
   {
@@ -90,22 +90,22 @@
     "url": "https://api.inveo.cl/estado/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
-    "status": "degraded",
-    "uptime": "98.68%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.63%",
-    "uptimeYear": "98.68%",
-    "time": 1234,
-    "timeDay": 924,
-    "timeWeek": 1120,
+    "status": "up",
+    "uptime": "98.67%",
+    "uptimeDay": "99.71%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "98.62%",
+    "uptimeYear": "98.67%",
+    "time": 1233,
+    "timeDay": 913,
+    "timeWeek": 1117,
     "timeMonth": 1240,
-    "timeYear": 1234,
+    "timeYear": 1233,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
       "2026-12-04": 19,
-      "2026-12-31": 0
+      "2026-12-31": 4
     }
   }
 ]
