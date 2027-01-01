@@ -1,7 +1,7 @@
 url: https://api.inveo.cl/estado/v1/
-status: up
+status: degraded
 code: 200
-responseTime: 676
-lastUpdated: 2027-01-01T14:28:22.579Z
+responseTime: 3486
+lastUpdated: 2027-01-01T14:33:06.806Z
 startTime: 2026-11-30T13:40:19.733Z
 generator: Upptime <https://github.com/upptime/upptime>
