@@ -24,8 +24,8 @@
     "slug": "inicio-de-sesion",
     "status": "degraded",
     "uptime": "96.12%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "91.67%",
     "uptimeYear": "96.12%",
     "time": 908,
@@ -39,7 +39,7 @@
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 307,
-      "2027-01-02": 0
+      "2027-01-02": 1
     }
   },
   {
