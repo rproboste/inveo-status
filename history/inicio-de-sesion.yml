@@ -1,7 +1,7 @@
 url: https://auth.inveo.cl/.well-known/openid-configuration
-status: degraded
+status: up
 code: 200
-responseTime: 4240
-lastUpdated: 2027-01-02T06:32:47.244Z
+responseTime: 603
+lastUpdated: 2027-01-02T06:37:20.597Z
 startTime: 2026-10-28T20:13:39.777Z
 generator: Upptime <https://github.com/upptime/upptime>
