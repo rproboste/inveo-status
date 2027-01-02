@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 842,
-    "timeDay": 732,
+    "timeDay": 734,
     "timeWeek": 790,
     "timeMonth": 828,
     "timeYear": 842,
@@ -29,7 +29,7 @@
     "uptimeMonth": "91.67%",
     "uptimeYear": "96.11%",
     "time": 907,
-    "timeDay": 750,
+    "timeDay": 745,
     "timeWeek": 760,
     "timeMonth": 823,
     "timeYear": 907,
@@ -52,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1385,
-    "timeDay": 979,
+    "time": 1384,
+    "timeDay": 981,
     "timeWeek": 1136,
     "timeMonth": 1220,
-    "timeYear": 1385,
+    "timeYear": 1384,
     "dailyMinutesDown": {}
   },
   {
@@ -66,21 +66,20 @@
     "slug": "api",
     "status": "up",
     "uptime": "99.37%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.37%",
-    "time": 1658,
-    "timeDay": 1728,
-    "timeWeek": 1478,
+    "time": 1657,
+    "timeDay": 1730,
+    "timeWeek": 1479,
     "timeMonth": 1545,
-    "timeYear": 1658,
+    "timeYear": 1657,
     "dailyMinutesDown": {
       "2026-10-30": 196,
       "2026-10-31": 386,
       "2026-11-18": 5,
-      "2026-12-08": 5,
-      "2027-01-02": 5
+      "2026-12-08": 5
     }
   },
   {
@@ -89,21 +88,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.inveo.cl.ico",
     "slug": "tareas-programadas",
     "status": "up",
-    "uptime": "98.71%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "98.62%",
-    "uptimeYear": "98.71%",
-    "time": 1240,
-    "timeDay": 1494,
+    "uptime": "98.72%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "98.63%",
+    "uptimeYear": "98.72%",
+    "time": 1239,
+    "timeDay": 1497,
     "timeWeek": 1097,
     "timeMonth": 1247,
-    "timeYear": 1240,
+    "timeYear": 1239,
     "dailyMinutesDown": {
       "2026-12-03": 203,
       "2026-12-02": 377,
-      "2026-12-04": 19,
-      "2027-01-02": 4
+      "2026-12-04": 19
     }
   }
 ]
